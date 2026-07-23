@@ -1,0 +1,7 @@
+*.env
+.env
+.env.*
+
+/.antigravity-ide
+/node_modules
+./dist
